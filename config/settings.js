@@ -46,14 +46,14 @@ const MUSIC_TRACKS = [
    Nama file harus:  img1.jpeg  img2.jpeg  … img8.jpeg
    Ganti caption (keterangan foto) di setiap baris.               */
 const GALLERY_PHOTOS = [
-  { file: "img1.jpeg", caption: "One smile from you can fix my whole day." },  // ← GANTI CAPTION
-  { file: "img2.jpeg", caption: "You're the reason my heart feels so full." },
-  { file: "img3.jpeg", caption: "Every second with you is my favorite." },
-  { file: "img4.jpeg", caption: "Some people search for happiness, I found mine in you." },
-  { file: "img5.jpeg", caption: "You turned my ordinary life into something beautiful." },
-  { file: "img6.jpeg", caption: "My heart feels safest when it's with you." },
-  { file: "img7.jpeg", caption: "If I could relive a moment, I'd choose us every time." },
-  { file: "img8.jpeg", caption: "Still my favorite person, always. " },
+  { file: "img1.jpeg", caption: "" },
+  { file: "img2.jpeg", caption: "Senyum terindah yang selalu membuat hatiku tenang." },
+  { file: "img3.jpeg", caption: "Setiap detik bersamamu selalu jadi favoritku." },
+  { file: "img4.jpeg", caption: "Aku dulu mencari kebahagiaan, lalu aku menemukannya dalam dirimu." },
+  { file: "img5.jpeg", caption: "Kamu mengubah hari-hari biasa menjadi sesuatu yang indah." },
+  { file: "img6.jpeg", caption: "Hatiku selalu merasa paling aman ketika bersamamu." },
+  { file: "img7.jpeg", caption: "Kalau bisa mengulang satu momen, aku akan selalu memilih kita." },
+  { file: "img8.jpeg", caption: "Tetap jadi orang favoritku, sekarang dan selamanya." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -62,7 +62,7 @@ const GALLERY_PHOTOS = [
    Setiap string adalah satu paragraf.
    Bisa ditambah atau dikurangi paragrafnya.                       */
 const LETTER_PARAGRAPHS = [
-  "Hari ini bukan cuma tentang bertambahnya usiamu, tapi tentang merayakan hadirnya kamu di dunia ini-orang yang membuat hari-hariku terasa jauh lebih hangat dan bermakna. Terima kasih ya, sudah menjadi sosok yang sangat luar biasa, yang selalu sabar, dan yang tak pernah lelah melengkapi kekuranganku.",
+  "Hari ini bukan cuma tentang bertambahnya usiamu, tapi tentang merayakan kehadiranmu di dunia ini—orang yang membuat hari-hariku terasa jauh lebih hangat dan bermakna. Terima kasih sudah menjadi sosok yang sangat luar biasa, selalu sabar, dan tak pernah lelah melengkapi kekuranganku.",
   "Walaupun saat ini ada jarak yang memisahkan kita, percaya deh, rasa sayang dan doaku untukmu enggak pernah terhalang oleh kilometer apa pun. Setiap detik yang kita lalui bersama, bahkan lewat layar ponsel sekalipun, selalu jadi cerita favorit yang pengen aku ulang terus-terusan.",
   "Di usiamu yang baru ini, aku berdoa semoga kamu selalu dilimpahi kebahagiaan yang tak terbatas, kesehatan yang prima, dan kemudahan dalam meraih semua mimpi-mimpimu. Semoga kamu selalu dikelilingi hal-hal baik dan orang-orang yang mencintaimu. Tetaplah jadi diri sendiri yang hangat dan mengagumkan seperti yang aku kenal.",
   "Selamat ulang tahun, cintaku. Aku sangat bersyukur bisa berjalan menyusuri waktu dan bertumbuh bersamamu.",
@@ -78,27 +78,27 @@ const LETTER_PARAGRAPHS = [
 const MEMORIES = [
   {
     depth: "2m",
-    year:  "Chapter One",
-    title: "Where It All Started",
-    text:  "That moment when everything just clicked and suddenly made sense.",
+    year:  "Bab Pertama",
+    title: "Saat Semua Dimulai",
+    text:  "Satu momen sederhana yang membuat segalanya terasa tepat pada tempatnya.",
   },
   {
     depth: "8m",
-    year:  "Chapter Two",
-    title: "The Quiet Days",
-    text:  "Just you, me, and those simple moments that ended up meaning everything.",
+    year:  "Bab Kedua",
+    title: "Hari-Hari yang Tenang",
+    text:  "Kamu dan aku, ditemani momen-momen sederhana yang ternyata berarti segalanya.",
   },
   {
     depth: "16m",
-    year:  "Chapter Three",
-    title: "Through the Storms",
-    text:  "We've had our rough days, but honestly, we always found our way back.",
+    year:  "Bab Ketiga",
+    title: "Melalui Badai Bersama",
+    text:  "Ada hari-hari sulit, tetapi kita selalu menemukan jalan kembali satu sama lain.",
   },
   {
     depth: "24m",
-    year:  "Chapter Four",
-    title: "Finding the Light",
-    text:  "You're literally the brightest part of my journey, even in the deepest waters.",
+    year:  "Bab Keempat",
+    title: "Menemukan Cahaya",
+    text:  "Kamu adalah bagian paling terang dalam perjalananku, bahkan di tengah laut terdalam sekalipun.",
   },
 ];
 
@@ -108,12 +108,12 @@ const MEMORIES = [
    icon: wave | shell | star | compass | anchor | heart
    text: isi ucapannya                                            */
 const WISHES = [
-  { icon: "wave",    text: "May this year bring you the calmness of the ocean and the depth of your kindness." },
-  { icon: "shell",   text: "Hope your days are as bright as the sun on the water, and your nights as peaceful as the receding tide." },
-  { icon: "star",    text: "May every little wish of yours arrive right when you need it the most." },
-  { icon: "compass", text: "Wherever this year takes you, I hope you always find your way back to the people who adore you." },
-  { icon: "anchor",  text: "Stay grounded, stay grateful, and honestly, just stay as beautiful as you are right now." },
-  { icon: "heart",   text: "Happy birthday — cheers to another year of memories totally worth keeping." },
+  { icon: "wave",    text: "Semoga tahun ini membawamu ketenangan seperti laut dan kedalaman hati yang penuh kebaikan." },
+  { icon: "shell",   text: "Semoga harimu seterang matahari di atas air dan malammu seteduh ombak yang mulai surut." },
+  { icon: "star",    text: "Semoga setiap harapan kecilmu terwujud tepat saat kamu paling membutuhkannya." },
+  { icon: "compass", text: "Ke mana pun tahun ini membawamu, semoga kamu selalu kembali kepada orang-orang yang menyayangimu." },
+  { icon: "anchor",  text: "Tetaplah rendah hati, bersyukur, dan selalu jadi dirimu yang luar biasa." },
+  { icon: "heart",   text: "Selamat ulang tahun—untuk satu tahun lagi yang penuh kenangan indah untuk disimpan." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -127,7 +127,7 @@ const WISHES = [
    Nomor WA untuk membalas pesan setelah lilin ditiup.
    Gunakan format internasional tanpa tanda + (contoh: 62812...) */
 const WHATSAPP_NUMBER = "6281234567890";   // ← GANTI NOMOR WA YANG ORDER
-const WHATSAPP_MESSAGE = "Hey, I just opened the bottle. Thank you for making my day! ✨"; // ← GANTI PESAN OTOMATIS
+const WHATSAPP_MESSAGE = "Aku baru saja membuka suratnya. Terima kasih sudah membuat hariku istimewa! ✨"; // ← GANTI PESAN OTOMATIS
 
 window.OCEAN_SETTINGS = {
     recipientName:    String(RECIPIENT_NAME),
